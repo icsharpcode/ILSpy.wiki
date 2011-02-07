@@ -8,7 +8,7 @@
 
 ## Latest Binaries for ILSpy
 
-We'll set up a build server soon.
+Build Server: [http://build.sharpdevelop.net/BuildArtefacts/#ILSpy](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
 
 ## Blog Posts on ILSpy Development
 
