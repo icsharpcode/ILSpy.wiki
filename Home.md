@@ -1,6 +1,8 @@
+ILSpy is the open-source .NET assembly browser and decompiler.
+
 ## ILSpy Roadmap
 
-* Add the decompiler
+* <del>Add the decompiler</del> done, TODO: Improve
 * Navigation history
 * Assembly Lists
 * Find References
@@ -9,6 +11,10 @@
 ## Latest Binaries for ILSpy
 
 Build Server: [http://build.sharpdevelop.net/BuildArtefacts/#ILSpy](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
+
+## Discussion Forum
+
+[http://community.sharpdevelop.net/forums/69.aspx](http://community.sharpdevelop.net/forums/69.aspx)
 
 ## Blog Posts on ILSpy Development
 
