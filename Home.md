@@ -1,12 +1,29 @@
 ILSpy is the open-source .NET assembly browser and decompiler.
 
+Development started after Red Gate [announced](http://www.red-gate.com/products/dotnet-development/reflector/announcement) that the free version of .NET Reflector would cease to exist by end of February 2011.
+
+## ILSpy Features
+
+* Assembly browsing
+* IL Disassembly
+* Decompilation to C#
+* Saving of resources
+* Search for types/methods/properties (substring)
+* Hyperlink-based type/method/property navigation
+* Base/Derived types navigation
+* Navigation history
+
 ## ILSpy Roadmap
 
-* <del>Add the decompiler</del> done, TODO: Improve
-* Navigation history
+* Improve the decompiler
 * Assembly Lists
 * Find References
 * Improve search performance
+* Save Assembly as C# Project
+* Debugger
+* Bookmarks
+* Extensibility via addins
+* Find usage (of type/method/property)
 
 ## Latest Binaries for ILSpy
 
