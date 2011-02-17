@@ -33,6 +33,8 @@ Build Server: [http://build.sharpdevelop.net/BuildArtefacts/#ILSpy](http://build
 
 [http://community.sharpdevelop.net/forums/69.aspx](http://community.sharpdevelop.net/forums/69.aspx)
 
+Please use the forum to discuss issues, feature ideas, et cetera. For bug reporting, either use the forum or if you have a GitHub account, add them directly to [https://github.com/icsharpcode/ILSpy/issues](https://github.com/icsharpcode/ILSpy/issues)
+
 ## Blog Posts on ILSpy Development
 
 * [Daniel Grunwald's blog](http://community.sharpdevelop.net/blogs/danielgrunwald/archive/tags/ILSpy/default.aspx)
