@@ -44,6 +44,10 @@ Please use the forum to discuss issues, feature ideas, et cetera. For bug report
 ## ILSpy Source Code
 See [https://github.com/icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy)
 
+## Screencasts, Demo & How To Videos
+
+* [Overview of features in ILSpy Build 296](http://www.youtube.com/watch?v=CDi5yT1ekuU) Resolution: 720p
+
 ## Screenshots
 
 Viewing IL (Build 199)
