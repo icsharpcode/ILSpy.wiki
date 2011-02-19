@@ -12,6 +12,7 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 * Hyperlink-based type/method/property navigation
 * Base/Derived types navigation
 * Navigation history
+* BAML to XAML decompiler
 
 ## ILSpy Roadmap
 
