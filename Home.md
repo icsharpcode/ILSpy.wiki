@@ -13,6 +13,7 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 * Base/Derived types navigation
 * Navigation history
 * BAML to XAML decompiler
+* Save Assembly as C# Project
 
 ## ILSpy Roadmap
 
@@ -20,7 +21,6 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 * Assembly Lists
 * Find References
 * Improve search performance
-* Save Assembly as C# Project
 * Debugger
 * Bookmarks
 * Extensibility via addins
