@@ -18,6 +18,10 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 ## ILSpy Roadmap
 
 * Improve the decompiler
+    * Improve control flow structure detection to eliminate gotos
+    * Add support for enumerators (yield return)
+    * Add support for object/collection initializers
+    * Add support for ?? and ?: operators
 * Assembly Lists
 * Find References
 * Improve search performance
@@ -25,6 +29,7 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 * Bookmarks
 * Extensibility via addins
 * Find usage (of type/method/property)
+
 
 ## Latest Binaries for ILSpy
 
