@@ -30,6 +30,11 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 
 Build Server: [http://build.sharpdevelop.net/BuildArtefacts/#ILSpy](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
 
+## Release History
+
+* 2/16/2011 First Preview Announcement
+* 2/4/2011 Development Starts (github repository created)
+
 ## Discussion Forum
 
 [http://community.sharpdevelop.net/forums/69.aspx](http://community.sharpdevelop.net/forums/69.aspx)
