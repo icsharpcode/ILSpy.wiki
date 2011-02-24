@@ -33,6 +33,10 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 
 ## Latest Binaries for ILSpy
 
+Want to know when major new features are added? When a new stable version is released? 
+
+[Follow us on Twitter!](http://twitter.com/ilspy)
+
 Build Server: [http://build.sharpdevelop.net/BuildArtefacts/#ILSpy](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
 
 ## Release History
