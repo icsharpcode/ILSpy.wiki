@@ -33,15 +33,16 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 
 ## Latest Binaries for ILSpy
 
-Want to know when major new features are added? When a new stable version is released? 
-
-[Follow us on Twitter!](http://twitter.com/ilspy)
-
 Build Server: [http://build.sharpdevelop.net/BuildArtefacts/#ILSpy](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
 
 ## Release History
 
-* 2/16/2011 First Preview Announcement
+Want to know when major new features are added? When a new stable version is released? 
+
+[Follow us on Twitter!](http://twitter.com/ilspy)
+
+* 2/24/2011 M1 (Milestone 1) Release [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/02/24/ilspy-1-0-m1-milestone-1.aspx)
+* 2/16/2011 First Preview [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/02/16/new-from-sharpdevelop-ilspy.aspx)
 * 2/4/2011 Development Starts (github repository created)
 
 ## Discussion Forum
