@@ -7,6 +7,7 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 * Assembly browsing
 * IL Disassembly
 * Decompilation to C#
+    * Supports lambdas and 'yield return'
 * Saving of resources
 * Search for types/methods/properties (substring)
 * Hyperlink-based type/method/property navigation
@@ -14,21 +15,19 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 * Navigation history
 * BAML to XAML decompiler
 * Save Assembly as C# Project
+* Find usage of field/method
+* Extensibile via plugins (MEF)
 
 ## ILSpy Roadmap
 
 * Improve the decompiler
-    * Improve control flow structure detection to eliminate gotos
-    * Add support for enumerators (yield return)
     * Add support for object/collection initializers
     * Add support for ?? and ?: operators
 * Assembly Lists
-* Find References
 * Improve search performance
 * Debugger
 * Bookmarks
-* Extensibility via addins
-* Find usage (of type/method/property)
+* Find usage of type/property/event
 
 
 ## Latest Binaries for ILSpy
@@ -77,3 +76,6 @@ Saving Resources (Build 199)
 
 Decompiling a Type to C# (Build 199)
 ![](http://community.sharpdevelop.net/photos/christophwille/images/34593/500x375.aspx)
+
+Decompiling method with 'yield return' (Build 528)
+![](http://community.sharpdevelop.net/blogs/danielgrunwald/ILSpy%20-%20yield%20return.png)
