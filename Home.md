@@ -21,13 +21,13 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 ## ILSpy Roadmap
 
 * Improve the decompiler
-    * Add support for object/collection initializers
-    * Add support for ?? and ?: operators
+    * Add support for object initializers
 * Assembly Lists
 * Improve search performance
 * Debugger
 * Bookmarks
 * Find usage of type/property/event
+
 
 
 ## Latest Binaries for ILSpy
