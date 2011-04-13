@@ -2,6 +2,17 @@ ILSpy is the open-source .NET assembly browser and decompiler.
 
 Development started after Red Gate [announced](http://www.red-gate.com/products/dotnet-development/reflector/announcement) that the free version of .NET Reflector would cease to exist by end of February 2011.
 
+## Download
+
+M2 Release (ILSpy 1.0.0.737):
+* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.737_M2_Binaries.zip/download)
+* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.737_M2_Source.zip/download)
+* [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/04/13/ilspy-1-0-milestone-2-quot-m2-quot.aspx)
+
+ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=5765d7a8-7722-4888-a970-ac39b33fd8ab&displaylang=en).
+
+Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
+
 ## ILSpy Features
 
 * Assembly browsing
@@ -28,11 +39,6 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 * Bookmarks
 * Find usage of type/property/event
 
-
-
-## Latest Binaries for ILSpy
-
-Build Server: [http://build.sharpdevelop.net/BuildArtefacts/#ILSpy](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
 
 ## Release History
 
