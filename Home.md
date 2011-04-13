@@ -33,6 +33,7 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 
 * Improve the decompiler
     * Add support for object initializers
+    * Display XML documentation
 * Assembly Lists
 * Improve search performance
 * Debugger
