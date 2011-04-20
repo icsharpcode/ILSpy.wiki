@@ -34,12 +34,12 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 * Improve the decompiler
     * Add support for object initializers
     * Display XML documentation
+    * Support C# 4.0 "dynamic"
 * Assembly Lists
 * Improve search performance
 * Debugger
 * Bookmarks
 * Find usage of type/property/event
-
 
 ## Release History
 
