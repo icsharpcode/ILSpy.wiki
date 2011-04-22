@@ -32,7 +32,7 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 ## ILSpy Roadmap
 
 * Improve the decompiler
-    * Add support for object initializers
+    * Add support for expression trees
     * Display XML documentation
     * Support C# 4.0 "dynamic"
 * Assembly Lists
