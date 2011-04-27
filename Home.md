@@ -43,7 +43,7 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 * Improve the decompiler
     * Add support for expression trees
     * Support C# 4.0 "dynamic"
-* Debugger
+* Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx), [integration builds](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyDebugger)
 * Bookmarks
 * Find usage of type/property/event
 * VB.NET support (longer horizon, NR5 isn't anywhere near complete enough for this)
