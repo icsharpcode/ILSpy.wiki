@@ -29,17 +29,24 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 * Find usage of field/method
 * Extensibile via plugins (MEF)
 
-## ILSpy Roadmap
+## ILSpy 1.0 Roadmap
+* Improve the decompiler
+    * Display XML documentation
+* Support all C# 4.0 features except for expression trees, dynamic, and fixed fields ("struct A{ public unsafe fixed int Field[[10]]; }")
+* Decompile ILSpy, recompile it, and get a working ILSpy version (might be hard)
+* Improve search (performance)
+* Make Analyzer UI easier to use
+* Assembly Lists
+
+## ILSpy - Further Down the Road
 
 * Improve the decompiler
     * Add support for expression trees
-    * Display XML documentation
     * Support C# 4.0 "dynamic"
-* Assembly Lists
-* Improve search performance
 * Debugger
 * Bookmarks
 * Find usage of type/property/event
+* VB.NET support (longer horizon, NR5 isn't anywhere near complete enough for this)
 
 ## Release History
 
