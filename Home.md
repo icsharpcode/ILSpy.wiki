@@ -19,6 +19,7 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 * IL Disassembly
 * Decompilation to C#
     * Supports lambdas and 'yield return'
+    * Shows XML documentation
 * Saving of resources
 * Search for types/methods/properties (substring)
 * Hyperlink-based type/method/property navigation
@@ -30,11 +31,8 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 * Extensibile via plugins (MEF)
 
 ## ILSpy 1.0 Roadmap
-* Improve the decompiler
-    * Display XML documentation
-* Support all C# 4.0 features except for expression trees, dynamic, and fixed fields ("struct A{ public unsafe fixed int Field[[10]]; }")
+* Support all C# 4.0 features except for expression trees, dynamic, and fixed fields 
 * Decompile ILSpy, recompile it, and get a working ILSpy version (might be hard)
-* Improve search (performance)
 * Make Analyzer UI easier to use
 * Assembly Lists
 
@@ -43,6 +41,8 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 * Improve the decompiler
     * Add support for expression trees
     * Support C# 4.0 "dynamic"
+    * Support fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
+    * Support C# 5.0 "async"
 * Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx), [integration builds](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyDebugger)
 * Bookmarks
 * Find usage of type/property/event
