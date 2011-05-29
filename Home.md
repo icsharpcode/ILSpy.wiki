@@ -32,21 +32,25 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 
 ## ILSpy 1.0 Roadmap
 * Support all C# 4.0 features except for expression trees, dynamic, and fixed fields 
-* Decompile ILSpy, recompile it, and get a working ILSpy version (might be hard)
 * Make Analyzer UI easier to use
+
+## ILSpy 2.0 Roadmap
 * Assembly Lists
+* Support the remaining C# 4.0 features
+    * Expression trees
+    * C# 4.0 "dynamic"
+    * Fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
+    * Simplify comparison operators on nullables
+    * Add casts where required to make C# overload resolution call the correct method
+* Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx), [integration builds](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyDebugger)
 
 ## ILSpy - Further Down the Road
-
-* Improve the decompiler
-    * Add support for expression trees
-    * Support C# 4.0 "dynamic"
-    * Support fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
-    * Support C# 5.0 "async"
-* Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx), [integration builds](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyDebugger)
+* Decompile to Visual Basic
+* Visual Basic support ([pre-info](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/04/28/ilspy-and-vb.aspx))
+* Support C# 5.0 "async"
 * Bookmarks
-* Find usage of type/property/event
-* VB.NET support ([pre-info](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/04/28/ilspy-and-vb.aspx))
+* Decompiling ILSpy with itself and recompiling the result should result in a working ILSpy copy
+* Assembly editing capabilities (similar to [Reflexil](http://reflexil.net/))
 
 
 ## Release History
