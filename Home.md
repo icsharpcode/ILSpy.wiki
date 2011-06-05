@@ -28,7 +28,8 @@ Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/Build
 * BAML to XAML decompiler
 * Save Assembly as C# Project
 * Find usage of field/method
-* Extensibile via plugins (MEF)
+* Extensible via [[plugins|Plugins]] (MEF)
+
 
 ## ILSpy 1.0 Roadmap
 * Support all C# 4.0 features except for expression trees, dynamic, and fixed fields 
