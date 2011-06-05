@@ -7,6 +7,6 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 
 This is a list of plugins contributed by ILSpy users:
 
-* None so far.
+* Sort the Assembly List Alphabetically [Plugin Assembly](http://users.senet.com.au/~mjbone/Alphabetize.Plugin.dll) [Plugin Source](http://users.senet.com.au/~mjbone/Alphabetize.Plugin.zip) by Michael Bone (developed against ILSpy version 1.0.0.943).
 
 Feel free to edit this page to add your own plugin.
