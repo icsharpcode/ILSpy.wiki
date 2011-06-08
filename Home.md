@@ -9,10 +9,11 @@ Beta Release (ILSpy 1.0.0.943):
 * [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.943_Beta_Source.zip/download)
 * [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/29/ilspy-1-0-beta.aspx)
 
-ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=5765d7a8-7722-4888-a970-ac39b33fd8ab&displaylang=en).
+ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=5765d7a8-7722-4888-a970-ac39b33fd8ab&amp;displaylang=en).
 
 Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
 
+Get ILSpy plugins from [[here|Plugins]].
 ## ILSpy Features
 
 * Assembly browsing
