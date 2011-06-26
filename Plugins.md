@@ -23,7 +23,7 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </tr><tr>
 <td><a href="http://denismarkelov.blogspot.com/p/ilspy-visualizer.html">ILSpy Visualizer</a> - Assemblies Browsing, type hierarchies visualization</td>
 <td>Denis Markelov</td>
-<td><a href="https://github.com/downloads/manunt/ILSpy-Visualizer-Plugin/build%200.9.zip">link</a></td>
+<td><a href="https://github.com/downloads/manunt/ILSpy-Visualizer-Plugin/build%200.91.zip">link</a></td>
 <td>1.0.0.943</td>
 <td><a href="https://github.com/manunt/ILSpy-Visualizer-Plugin">link</a></td>
 </tr>
