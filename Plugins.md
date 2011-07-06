@@ -9,23 +9,33 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <caption>This is a list of plugins contributed by ILSpy users:</caption>
 <thead><tr>
 <td>Description</td>
+<td>Version</td>
 <td>Author</td>
+<td>Developed/Compiled Against</td>
 <td>Binary</td>
-<td>developed/compiled against</td>
 <td>Source</td>
 </tr></thead>
 <tr>
-<td>Sort the Assembly List Alphabetically</td>
+<td>Alphabetical Assembly Sort - Case-insensitive assembly sorting</td>
+<td align="center">1.0.0.1
 <td>Michael Bone</td>
-<td><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a></td>
-<td>1.0.0.943</td>
-<td><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a></td>
+<td align="center">1.0.0.943
+<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a>
+<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a>
+</tr><tr>
+<td>Alphabetical Assembly Sort - Case-insensitive, SxS assembly sorting</td>
+<td align="center">1.0.0.2
+<td>Michael Bone and Jordan Pickwell</td>
+<td align="center">1.0.0.988
+<td align="center"><a href="http://www.multiupload.com/36RCB22FUF">link</a>
+<td align="center"><a href="http://www.multiupload.com/OQWUIOMEC7">link</a>
 </tr><tr>
 <td><a href="http://denismarkelov.blogspot.com/p/ilspy-visualizer.html">ILSpy Visualizer</a> - Assemblies Browsing, type hierarchies visualization</td>
+<td align="center">0.91
 <td>Denis Markelov</td>
-<td><a href="https://github.com/downloads/manunt/ILSpy-Visualizer-Plugin/build%200.91.zip">link</a></td>
-<td>1.0.0.943</td>
-<td><a href="https://github.com/manunt/ILSpy-Visualizer-Plugin">link</a></td>
+<td align="center">1.0.0.943
+<td align="center"><a href="https://github.com/downloads/manunt/ILSpy-Visualizer-Plugin/build%200.91.zip">link</a>
+<td align="center"><a href="https://github.com/manunt/ILSpy-Visualizer-Plugin">link</a>
 </tr>
 </table>
 
