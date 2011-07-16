@@ -4,14 +4,14 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 
 ## Download
 
-Beta Release (ILSpy 1.0.0.943):
-* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.943_Beta_Binaries.zip/download)
-* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.943_Beta_Source.zip/download)
+Version 1.0 (ILSpy 1.0.0.1000):
+* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Binaries.zip/download)
+* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Source.zip/download)
 * [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/29/ilspy-1-0-beta.aspx)
 
 ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=5765d7a8-7722-4888-a970-ac39b33fd8ab&amp;displaylang=en).
 
-Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/BuildArtefacts/#ILSpy)
+Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyMaster)
 
 Get ILSpy plugins from [[here|Plugins]].
 
@@ -62,6 +62,7 @@ Want to know when major new features are added? When a new stable version is rel
 
 [Follow us on Twitter!](http://twitter.com/ilspy)
 
+* 7/16/2011 Version 1.0
 * 5/29/2011 Beta [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/29/ilspy-1-0-beta.aspx)
 * 5/4/2011 M3 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/04/ilspy-1-0-m3-object-initializer-search-ui-xml-documentation.aspx)
 * 4/13/2011 M2 [annoucement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/04/13/ilspy-1-0-milestone-2-quot-m2-quot.aspx)
