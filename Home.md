@@ -7,7 +7,7 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 Version 1.0 (ILSpy 1.0.0.1000):
 * [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Binaries.zip/download)
 * [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Source.zip/download)
-* [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/29/ilspy-1-0-beta.aspx)
+* [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/07/16/ilspy-1-0-has-landed.aspx)
 
 ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=5765d7a8-7722-4888-a970-ac39b33fd8ab&amp;displaylang=en).
 
@@ -33,10 +33,6 @@ Get ILSpy plugins from [[here|Plugins]].
 * Extensible via [[plugins|Plugins]] (MEF)
 
 
-## ILSpy 1.0 Roadmap
-* Support all C# 4.0 features except for expression trees, dynamic, and fixed fields 
-* Make Analyzer UI easier to use
-
 ## ILSpy 2.0 Roadmap
 * Assembly Lists
 * Support the remaining C# 4.0 features
@@ -45,11 +41,10 @@ Get ILSpy plugins from [[here|Plugins]].
     * Fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
     * Simplify comparison operators on nullables
     * Add casts where required to make C# overload resolution call the correct method
-* Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx), [integration builds](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyDebugger)
+* Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx)
+* Decompile to Visual Basic ([pre-info](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/04/28/ilspy-and-vb.aspx))
 
 ## ILSpy - Further Down the Road
-* Decompile to Visual Basic
-* Visual Basic support ([pre-info](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/04/28/ilspy-and-vb.aspx))
 * Support C# 5.0 "async"
 * Bookmarks
 * Decompiling ILSpy with itself and recompiling the result should result in a working ILSpy copy
@@ -62,7 +57,7 @@ Want to know when major new features are added? When a new stable version is rel
 
 [Follow us on Twitter!](http://twitter.com/ilspy)
 
-* 7/16/2011 Version 1.0
+* 7/16/2011 Version 1.0 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/07/16/ilspy-1-0-has-landed.aspx)
 * 5/29/2011 Beta [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/29/ilspy-1-0-beta.aspx)
 * 5/4/2011 M3 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/04/ilspy-1-0-m3-object-initializer-search-ui-xml-documentation.aspx)
 * 4/13/2011 M2 [annoucement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/04/13/ilspy-1-0-milestone-2-quot-m2-quot.aspx)
