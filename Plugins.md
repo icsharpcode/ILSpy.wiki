@@ -11,15 +11,15 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td>Description</td>
 <td>Version</td>
 <td>Author</td>
-<td>Developed/Compiled Against</td>
+<td>Compiled Against</td>
 <td>Binary</td>
 <td>Source</td>
 </tr></thead>
 <tr>
 <td>Alphabetical Assembly Sort - Case-insensitive assembly sorting</td>
-<td align="center">1.0.0.1
+<td align="center">1.0.0.2
 <td>Michael Bone</td>
-<td align="center">1.0.0.943
+<td align="center">1.0.0.1000
 <td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a>
 <td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a>
 </tr><tr>
