@@ -30,7 +30,7 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="http://www.multiupload.com/36RCB22FUF">link</a>
 <td align="center"><a href="http://www.multiupload.com/OQWUIOMEC7">link</a>
 </tr><tr>
-<td><a href="http://denismarkelov.blogspot.com/p/ilspy-visualizer.html">ILSpy Visualizer</a> - Assemblies browsing, type hierarchies visualization</td>
+<td><a href="http://www.denismarkelov.com/p/ilspy-visualizer.html">ILSpy Visualizer</a> - Assemblies browsing, type hierarchies visualization</td>
 <td align="center">0.93
 <td>Denis Markelov</td>
 <td align="center">1.0.0.1000
