@@ -31,10 +31,10 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="http://www.multiupload.com/OQWUIOMEC7">link</a>
 </tr><tr>
 <td><a href="http://www.denismarkelov.com/p/ilspy-visualizer.html">ILSpy Visualizer</a> - Assemblies browsing, type hierarchies visualization</td>
-<td align="center">0.95
+<td align="center">0.96
 <td>Denis Markelov</td>
 <td align="center">1.0.0.1000
-<td align="center"><a href="https://github.com/downloads/manunt/ILSpy-Visualizer-Plugin/build%200.95.zip">link</a>
+<td align="center"><a href="https://github.com/downloads/manunt/ILSpy-Visualizer-Plugin/build%200.96.zip">link</a>
 <td align="center"><a href="https://github.com/manunt/ILSpy-Visualizer-Plugin">link</a>
 </tr>
 </table>
