@@ -30,11 +30,11 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="http://www.multiupload.com/36RCB22FUF">link</a>
 <td align="center"><a href="http://www.multiupload.com/OQWUIOMEC7">link</a>
 </tr><tr>
-<td><a href="http://www.denismarkelov.com/p/assembly-visualizer.html">Assembly Visualizer</a> - Assemblies browsing, type hierarchies visualization</td>
-<td align="center">0.98
+<td><a href="http://www.denismarkelov.com/p/assembly-visualizer.html">Assembly Visualizer</a> - Type hierarchies and assembly references visualization</td>
+<td align="center">0.99
 <td>Denis Markelov</td>
 <td align="center">1.0.0.1000
-<td align="center"><a href="https://github.com/downloads/manunt/AssemblyVisualizer/ILSpy%20Visualizer%200.98.zip">link</a>
+<td align="center"><a href="https://github.com/downloads/manunt/AssemblyVisualizer/ILSpy%20Visualizer%200.99.zip">link</a>
 <td align="center"><a href="https://github.com/manunt/AssemblyVisualizer">link</a>
 </tr>
 </table>
