@@ -35,18 +35,17 @@ Get ILSpy plugins from [[here|Plugins]].
 
 ## ILSpy 2.0 Roadmap
 * Assembly Lists
-* Support the remaining C# 4.0 features
-    * Expression trees
-    * C# 4.0 "dynamic"
-    * Fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
-    * Simplify comparison operators on nullables
-    * Add casts where required to make C# overload resolution call the correct method
+* Support for Expression trees
+* Support for lifted operatores on nullables
 * Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx)
 * Decompile to Visual Basic ([pre-info](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/04/28/ilspy-and-vb.aspx))
+* Support for fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
 
 ## ILSpy - Further Down the Road
-* Support C# 5.0 "async"
 * Bookmarks
+* Support C# 4.0 "dynamic"
+* Support C# 5.0 "async"
+* Add casts where required to make C# overload resolution call the correct method
 * Decompiling ILSpy with itself and recompiling the result should result in a working ILSpy copy
 * Assembly editing capabilities (similar to [Reflexil](http://reflexil.net/))
 
