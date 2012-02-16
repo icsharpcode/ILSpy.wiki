@@ -4,6 +4,10 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 
 ## Download
 
+Version 2.0 Beta 1 (ILSpy 2.0.0.1564):
+* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1564_Beta_Binaries.zip/download)
+* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1564_Beta_Source.zip/download)
+
 Version 1.0 (ILSpy 1.0.0.1000):
 * [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Binaries.zip/download)
 * [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Source.zip/download)
@@ -14,6 +18,7 @@ ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?Fam
 Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyMaster)
 
 Get ILSpy plugins from [[here|Plugins]].
+
 
 ## ILSpy Features
 
