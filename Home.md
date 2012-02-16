@@ -28,6 +28,7 @@ Get ILSpy plugins from [[here|Plugins]].
     * Supports lambdas and 'yield return'
     * Shows XML documentation
 * Saving of resources
+* Save decompiled assembly as .csproj
 * Search for types/methods/properties (substring)
 * Hyperlink-based type/method/property navigation
 * Base/Derived types navigation
@@ -36,6 +37,7 @@ Get ILSpy plugins from [[here|Plugins]].
 * Save Assembly as C# Project
 * Find usage of field/method
 * Extensible via [[plugins|Plugins]] (MEF)
+
 
 
 ## ILSpy 2.0 Roadmap
