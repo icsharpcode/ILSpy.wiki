@@ -4,18 +4,15 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 
 ## Download
 
-Version 2.0 Beta 1 (ILSpy 2.0.0.1564):
-* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1564_Beta_Binaries.zip/download)
-* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1564_Beta_Source.zip/download)
-
-Version 1.0 (ILSpy 1.0.0.1000):
-* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Binaries.zip/download)
-* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/1.0/ILSpy_1.0.0.1000_Source.zip/download)
+Version 2.0 (ILSpy 2.0.0.1595):
+* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1595_RTW_Binaries.zip/download)
+* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1595_RTW_Source.zip/download)
 * [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/07/16/ilspy-1-0-has-landed.aspx)
 
 ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=5765d7a8-7722-4888-a970-ac39b33fd8ab&amp;displaylang=en).
 
 Test the latest ILSpy builds: [Build Server](http://build.sharpdevelop.net/BuildArtefacts/#ILSpyMaster)
+Old versions are available on [SourceForge](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/).
 
 Get ILSpy plugins from [[here|Plugins]].
 
@@ -27,6 +24,7 @@ Get ILSpy plugins from [[here|Plugins]].
 * Decompilation to C#
     * Supports lambdas and 'yield return'
     * Shows XML documentation
+* Decompilation to VB
 * Saving of resources
 * Save decompiled assembly as .csproj
 * Search for types/methods/properties (substring)
@@ -37,22 +35,15 @@ Get ILSpy plugins from [[here|Plugins]].
 * Save Assembly as C# Project
 * Find usage of field/method
 * Extensible via [[plugins|Plugins]] (MEF)
-
-
-
-## ILSpy 2.0 Roadmap
 * Assembly Lists
-* Support for Expression trees
-* Support for lifted operatores on nullables
-* Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx)
-* Decompile to Visual Basic ([pre-info](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/04/28/ilspy-and-vb.aspx))
-* Support for fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
 
 ## ILSpy - Further Down the Road
 * Bookmarks
+* Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx)
 * Support C# 4.0 "dynamic"
 * Support C# 5.0 "async"
 * Add casts where required to make C# overload resolution call the correct method
+* Support for fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
 * Decompiling ILSpy with itself and recompiling the result should result in a working ILSpy copy
 * Assembly editing capabilities (similar to [Reflexil](http://reflexil.net/))
 
@@ -63,6 +54,8 @@ Want to know when major new features are added? When a new stable version is rel
 
 [Follow us on Twitter!](http://twitter.com/ilspy)
 
+* 4/15/2012 Version 2.0
+* 2/16/2012 2.0 Beta [announcement](http://community.sharpdevelop.net/blogs/danielgrunwald/archive/2012/02/16/ilspy-2-0-beta-1.aspx)
 * 7/16/2011 Version 1.0 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/07/16/ilspy-1-0-has-landed.aspx)
 * 5/29/2011 Beta [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/29/ilspy-1-0-beta.aspx)
 * 5/4/2011 M3 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/04/ilspy-1-0-m3-object-initializer-search-ui-xml-documentation.aspx)
