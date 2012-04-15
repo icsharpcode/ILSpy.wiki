@@ -54,7 +54,7 @@ Want to know when major new features are added? When a new stable version is rel
 
 [Follow us on Twitter!](http://twitter.com/ilspy)
 
-* 4/15/2012 Version 2.0
+* 4/15/2012 Version 2.0 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2012/04/15/ilspy-2-0-final.aspx)
 * 2/16/2012 2.0 Beta [announcement](http://community.sharpdevelop.net/blogs/danielgrunwald/archive/2012/02/16/ilspy-2-0-beta-1.aspx)
 * 7/16/2011 Version 1.0 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/07/16/ilspy-1-0-has-landed.aspx)
 * 5/29/2011 Beta [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/05/29/ilspy-1-0-beta.aspx)
@@ -63,6 +63,7 @@ Want to know when major new features are added? When a new stable version is rel
 * 2/24/2011 M1 (Milestone 1) Release [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/02/24/ilspy-1-0-m1-milestone-1.aspx)
 * 2/16/2011 First Preview [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/02/16/new-from-sharpdevelop-ilspy.aspx)
 * 2/4/2011 Development Starts (github repository created)
+
 
 ## Discussion Forum
 
