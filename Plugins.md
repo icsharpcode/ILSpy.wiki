@@ -17,9 +17,9 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </tr></thead>
 <tr>
 <td>Alphabetical Assembly Sort - Case-insensitive assembly sorting</td>
-<td align="center">1.0.0.2
+<td align="center">1.0.0.3
 <td>Michael Bone</td>
-<td align="center">1.0.0.1000
+<td align="center">2.0.0.1595
 <td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a>
 <td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a>
 </tr><tr>
