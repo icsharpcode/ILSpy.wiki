@@ -4,10 +4,10 @@ Development started after Red Gate [announced](http://www.red-gate.com/products/
 
 ## Download
 
-Version 2.0 (ILSpy 2.0.0.1595):
-* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1595_RTW_Binaries.zip/download)
-* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.0.0.1595_RTW_Source.zip/download)
-* [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2012/04/15/ilspy-2-0-final.aspx)
+Version 2.1 (ILSpy 2.1.0.1603):
+* [Binaries](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.1.0.1603_RTW_Binaries.zip/download)
+* [Source Code](http://sourceforge.net/projects/sharpdevelop/files/ILSpy/2.0/ILSpy_Master_2.1.0.1603_RTW_Source.zip/download)
+* [Release Notes](http://community.sharpdevelop.net/blogs/christophwille/archive/2012/06/03/ilspy-2-1-async-await-decompilation-support.aspx)
 
 ILSpy requires [.NET 4.0](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=5765d7a8-7722-4888-a970-ac39b33fd8ab&amp;displaylang=en).
 
@@ -21,6 +21,7 @@ Get ILSpy plugins from [[here|Plugins]].
 
 * Assembly browsing
 * IL Disassembly
+* Support C# 5.0 "async"
 * Decompilation to C#
     * Supports lambdas and 'yield return'
     * Shows XML documentation
@@ -41,7 +42,6 @@ Get ILSpy plugins from [[here|Plugins]].
 * Bookmarks
 * Debugger [Eusebiu's blog](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx)
 * Support C# 4.0 "dynamic"
-* Support C# 5.0 "async"
 * Add casts where required to make C# overload resolution call the correct method
 * Support for fixed fields ("`struct A{ public unsafe fixed int Field[10]; `}")
 * Decompiling ILSpy with itself and recompiling the result should result in a working ILSpy copy
@@ -54,6 +54,7 @@ Want to know when major new features are added? When a new stable version is rel
 
 [Follow us on Twitter!](http://twitter.com/ilspy)
 
+* 6/3/2012 Version 2.1 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2012/06/03/ilspy-2-1-async-await-decompilation-support.aspx)
 * 4/15/2012 Version 2.0 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2012/04/15/ilspy-2-0-final.aspx)
 * 2/16/2012 2.0 Beta [announcement](http://community.sharpdevelop.net/blogs/danielgrunwald/archive/2012/02/16/ilspy-2-0-beta-1.aspx)
 * 7/16/2011 Version 1.0 [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/07/16/ilspy-1-0-has-landed.aspx)
@@ -63,6 +64,7 @@ Want to know when major new features are added? When a new stable version is rel
 * 2/24/2011 M1 (Milestone 1) Release [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/02/24/ilspy-1-0-m1-milestone-1.aspx)
 * 2/16/2011 First Preview [announcement](http://community.sharpdevelop.net/blogs/christophwille/archive/2011/02/16/new-from-sharpdevelop-ilspy.aspx)
 * 2/4/2011 Development Starts (github repository created)
+
 
 
 ## Discussion Forum
