@@ -38,7 +38,7 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="https://github.com/manunt/AssemblyVisualizer">link</a>
 </tr><tr>
 <td><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">Copy fully qualified type name</a> to clipboard</td>
-<td align="center">1.0.0.0
+<td align="center">1.0.0.1
 <td>Donatas Maciunas</td>
 <td align="center">2.0.0.1595
 <td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin/raw/master/Plugin/ILSpy.CopyFullyQualifiedTypeName.Plugin.dll">link</a>
