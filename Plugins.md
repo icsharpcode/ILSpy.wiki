@@ -33,8 +33,8 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td>Assembly Visualizer - Type hierarchies, assembly references and member interactions visualization</td>
 <td align="center">1.0.2.1
 <td>Denis Markelov</td>
-<td align="center">2.1.0.1603
-<td align="center"><a href="https://dl.dropbox.com/u/24107530/Downloads/ILSpy%20Visualizer%201.0.2.1%20for%202.1.0.1603.zip">link</a>
+<td align="center">2.3.0.1827
+<td align="center"><a href="https://github.com/denismarkelov/AssemblyVisualizer/releases">link</a>
 <td align="center"><a href="http://denismarkelov.github.com/AssemblyVisualizer">link</a>
 </tr><tr>
 <td><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">Copy fully qualified type name</a> to clipboard</td>
