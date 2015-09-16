@@ -44,6 +44,14 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin/raw/master/Plugin/ILSpy.CopyFullyQualifiedTypeName.Plugin.dll">link</a>
 <td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">link</a>
 </tr>
+<tr>
+<td><a href="http://reflexil.net/">Reflexil </a> is an assembly editor </td>
+<td align="center">2.0
+<td>Sebastien Lebreton</td>
+<td align="center">2.3
+<td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a>
+<td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a>
+</tr>
 </table>
 
 Feel free to edit this page to add your own plugin.
