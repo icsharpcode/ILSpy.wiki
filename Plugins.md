@@ -7,50 +7,71 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 
 <table>
 <caption>This is a list of plugins contributed by ILSpy users:</caption>
-<thead><tr>
+<thead>
+
+<tr>
 <td>Description</td>
 <td>Version</td>
 <td>Author</td>
 <td>Compiled Against</td>
 <td>Binary</td>
 <td>Source</td>
-</tr></thead>
+</tr>
+
+</thead>
+
 <tr>
 <td>Alphabetical Assembly Sort - Case-insensitive assembly sorting</td>
-<td align="center">1.0.0.3
+<td align="center">1.0.0.3</td>
 <td>Michael Bone</td>
-<td align="center">2.0.0.1595
-<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a>
-<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a>
-</tr><tr>
-<td>Alphabetical Assembly Sort - Case-insensitive, SxS assembly sorting</td>
-<td align="center">1.0.0.2
-<td>Michael Bone and Jordan Pickwell</td>
-<td align="center">1.0.0.988
-<td align="center"><a href="http://www.multiupload.com/36RCB22FUF">link</a>
-<td align="center"><a href="http://www.multiupload.com/OQWUIOMEC7">link</a>
-</tr><tr>
-<td>Assembly Visualizer - Type hierarchies, assembly references and member interactions visualization</td>
-<td align="center">1.0.3.0
-<td>Denis Markelov</td>
-<td align="center">2.3.0.1827
-<td align="center"><a href="https://github.com/denismarkelov/AssemblyVisualizer/releases">link</a>
-<td align="center"><a href="http://denismarkelov.github.com/AssemblyVisualizer">link</a>
-</tr><tr>
-<td><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">Copy fully qualified type name</a> to clipboard</td>
-<td align="center">1.0.0.1
-<td>Donatas Maciunas</td>
-<td align="center">2.0.0.1595
-<td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin/raw/master/Plugin/ILSpy.CopyFullyQualifiedTypeName.Plugin.dll">link</a>
-<td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">link</a>
+<td align="center">2.0.0.1595</td>
+<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a></td>
+<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a></td>
 </tr>
+
+<tr>
+<td>Alphabetical Assembly Sort - Case-insensitive, SxS assembly sorting</td>
+<td align="center">1.0.0.2</td>
+<td>Michael Bone and Jordan Pickwell</td>
+<td align="center">1.0.0.988</td>
+<td align="center"><a href="http://www.multiupload.com/36RCB22FUF">link</a></td>
+<td align="center"><a href="http://www.multiupload.com/OQWUIOMEC7">link</a></td>
+</tr>
+
+<tr>
+<td>Assembly Visualizer - Type hierarchies, assembly references and member interactions visualization</td>
+<td align="center">1.0.3.0</td>
+<td>Denis Markelov</td>
+<td align="center">2.3.0.1827</td>
+<td align="center"><a href="https://github.com/denismarkelov/AssemblyVisualizer/releases">link</a></td>
+<td align="center"><a href="http://denismarkelov.github.com/AssemblyVisualizer">link</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">Copy fully qualified type name</a> to clipboard</td>
+<td align="center">1.0.0.1</td>
+<td>Donatas Maciunas</td>
+<td align="center">2.0.0.1595</td>
+<td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin/raw/master/Plugin/ILSpy.CopyFullyQualifiedTypeName.Plugin.dll">link</a></td>
+<td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">link</a></td>
+</tr>
+
 <tr>
 <td><a href="http://reflexil.net/">Reflexil </a> is an assembly editor </td>
-<td align="center">2.0
+<td align="center">2.0</td>
 <td>Sebastien Lebreton</td>
-<td align="center">2.3
-<td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a>
-<td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a>
+<td align="center">2.3</td>
+<td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a></td>
+<td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a></td>
+</tr>
+
+<tr>
+<td>AssemblyWatcher - a plugin which reloads assemblies when they change</td>
+<td align="center">0.0.1-alpha</td>
+<td>Raminder Singh</td>
+<td align="center">2.3.2.1888</td>
+<td align="center"><a href="https://github.com/imor/AssemblyWatcher/releases">link</a>
+<td align="center"><a href="https://github.com/imor/AssemblyWatcher">link</a>
 </tr>
 </table>
 
