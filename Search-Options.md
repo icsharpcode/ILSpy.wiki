@@ -1,5 +1,6 @@
 # Filter by entity
 You can filter results by entity type:
+* Types and Members (short: `tm`)
 * Type (short: `t`)
 * Member (short: `m`)
 * Method (short: `md`)
