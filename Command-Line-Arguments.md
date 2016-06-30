@@ -26,7 +26,7 @@ Available options:
     
     /navigateTo:tag    Navigates to the member specified by the given ID string.
                        The member is searched for only in the assemblies specified on the command line.
-                       Example: 'ILSpy ILSpy.exe /navigateTo:T:ICSharpCode.ILSpy.CommandLineArguments'
+                       Example: 'ILSpy /navigateTo:T:ICSharpCode.ILSpy.CommandLineArguments'
                        
                        The syntax of ID strings is described in appendix A of the C# language specification.
     
