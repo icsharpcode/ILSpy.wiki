@@ -17,6 +17,7 @@ The major changes in the new decompiler are:
 * The required portions of ICSharpCode.NRefactory are included into ICSharpCode.Decompiler.
 
 Roadmap:
+
 1. ILSpy should be able to decompile itself, and still work when re-compiled from the decompiled code. (= correctness)
 2. Add back async/await decompilation, and other transform the old ILSpy that are not yet ported to the new decompiler. (= make decompiled code more pretty by using higher-level constructs)
 3. Add support for new code patterns used by the Roslyn C# compiler.
