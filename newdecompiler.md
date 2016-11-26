@@ -14,6 +14,7 @@ The major changes in the new decompiler are:
 * ILAst uses (extended) basic blocks for control flow.
 * Many transforms now are run per-block, which solves a number of problems related to transform pass ordering.
 * In debug builds, transform steps can be tracked via the `Stepper` API to visualize the decompilation process.
+* Instead of `Cecil.TypeReference`, the decompiler now uses the NRefactory TypeSystem.
 * The required portions of ICSharpCode.NRefactory are included into ICSharpCode.Decompiler.
 
 Roadmap:
@@ -22,3 +23,4 @@ Roadmap:
 2. Add back async/await decompilation, and other transform the old ILSpy that are not yet ported to the new decompiler. (= make decompiled code more pretty by using higher-level constructs)
 3. Add support for new code patterns used by the Roslyn C# compiler.
 4. Add support for C# 6 and 7 language features.
+5. Optimize the decompiler.
