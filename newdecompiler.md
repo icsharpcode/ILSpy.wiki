@@ -9,7 +9,7 @@ Examples of issues fixed by the new architecture:
 
 The major changes in the new decompiler are:
 * ILAst instructions now carry an IL stack type (`enum StackType`), so the bit width of operations is known.
-* ILAst instructions no longer use C# types; those are introduced only when converting C#->IL.
+* ILAst instructions no longer use C# types; those are introduced only when converting ILAst->C#.
 * ILAst instruction set is reduced and now has clear semantics for each operation.
 * ILAst uses (extended) basic blocks for control flow.
 * Many transforms now are run per-block, which solves a number of problems related to transform pass ordering.
