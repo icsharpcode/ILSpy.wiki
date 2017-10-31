@@ -34,3 +34,12 @@ ITypeDefinition typeInfo = decompiler.TypeSystem.Compilation.FindType(name).GetD
 IMemberDefinition cecilProperty = decompiler.TypeSystem.GetCecil(typeInfo.Properties.First()).Resolve();
 Console.WriteLine(decompiler.DecompileAsString(cecilProperty));
 ```
+
+* If you need the Cecil ModuleDefinition
+
+```
+var decompiler = new CSharpDecompiler("Demo.ConsoleApp.exe", new DecompilerSettings());
+var name = new FullTypeName("Demo.ConsoleApp.Test+NestedClassTest");
+ITypeDefinition type = decompiler.TypeSystem.Compilation.FindType(name).GetDefinition();
+var module = decompiler.TypeSystem.GetCecil(type).Module
+```
