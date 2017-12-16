@@ -1,4 +1,4 @@
-* tbd [ILSpy 3.0](ILSpy 3.0 Release Notes)
+* tbd [[ILSpy 3.0|ILSpy 3.0 Release Notes]]
 * 6/5/2016 [Version 2.4](https://github.com/icsharpcode/ILSpy/issues?q=milestone%3A2.4+is%3Aclosed)
 * 4/9/2016 [Version 2.3.2](https://github.com/icsharpcode/ILSpy/releases/tag/v2.3.2)
 * 7/13/2015 [Version 2.3.1](https://github.com/icsharpcode/ILSpy/releases/tag/2.3.1)
