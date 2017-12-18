@@ -1,4 +1,5 @@
-Release date: tbd
+Release date: 12/18/2017
+Downloads: [https://github.com/icsharpcode/ILSpy/releases/tag/v3.0](https://github.com/icsharpcode/ILSpy/releases/tag/v3.0)
 
 This release's dominating theme was rearchitecting the underlying decompiler engine. Daniel provided a great write-up of what that all entailed in the [[newdecompiler architecture notes|newdecompiler]] in this Wiki.
 
