@@ -3,6 +3,7 @@ If your software is using ICS.Decompiler, please add it to the list:
 ## Open Source
 
 * [FsAutoComplete](https://github.com/fsharp/FsAutoComplete)
+* [SharpLab](https://sharplab.io)
 
 ## Commercial / Free (not OSS)
 
