@@ -8,3 +8,4 @@ If your software is using ICS.Decompiler, please add it to the list:
 ## Commercial / Free (not OSS)
 
 * [Visual Studio 15.6 (and later)](https://www.visualstudio.com/) via Roslyn which is OSS
+* CodeTrack (https://www.getcodetrack.com/)
