@@ -84,7 +84,7 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </tr>
 
 <tr>
-<td>XSharp Language decompiler</td>
+<td><a href="https://www.xsharp.info/">XSharp Language</a> decompiler</td>
 <td align="center">1.0.0-alpha</td>
 <td>Fabrice Foray</td>
 <td align="center">3.1.0.3652</td>
