@@ -87,9 +87,9 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td>XSharp Language decompiler</td>
 <td align="center">1.0.0-alpha</td>
 <td>Fabrice Foray</td>
-<td align="center">3.1.0.3637 - beta2</td>
-<td align="center"><a href="https://dotnetfalconcontent.blob.core.windows.net/ilspy-plugin-to-decompile-an-assembly-with-reflectionemit/ILGenerationLanguage.Plugin.dll">link</a>
-<td align="center"><a href="https://github.com/conwid/ILGenerationLanguage">link</a>
+<td align="center">3.1.0.3652</td>
+<td align="center"><a href="https://www.xsharp.info/itm-downloads/download?path=general%252FILSpy.XSharpLanguage.Plugin.zip">link</a>
+<td align="center"><a href="https://github.com/X-Sharp/ILSpy-Plugin">link</a>
 </tr>
 
 </table>
