@@ -92,6 +92,15 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="https://github.com/X-Sharp/ILSpy-Plugin">link</a>
 </tr>
 
+<tr>
+<td>CosturaPlugin - Loading embedded references from resources</td>
+<td align="center">1.1.0</td>
+<td>takeshix</td>
+<td align="center">3.1.0.3655</td>
+<td align="center"><a href="https://github.com/takeshixx/ILSpy-CosturaPlugin/releases">link</a>
+<td align="center"><a href="https://github.com/takeshixx/ILSpy-CosturaPlugin">link</a>
+</tr>
+
 </table>
 
 Feel free to edit this page to add your own plugin.
