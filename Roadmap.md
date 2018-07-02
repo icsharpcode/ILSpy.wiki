@@ -5,7 +5,7 @@ Current language feature status of the master branch is detailled in [issue #829
 | Release Date | Version | Description |
 |-------------:|---------|-------------|
 | 24th June 2018 | 3.2.0 RC | Last release candidate of 3.2 ([changelog](https://github.com/icsharpcode/ILSpy/releases/tag/v3.2-rc)) |
-Mid of July | 3.2.0 | No changes from RC to RTM planned, except for hotfixes |
+1st July 2018 | 3.2.0 | Final release of 3.2 ([changelog](https://github.com/icsharpcode/ILSpy/releases/tag/v3.2.0)) |
 | Fall/Winter 2018 | 4.0.0 | Next major release with architectural changes to leverage better performance and improved correctness. |
 
 # Plans
