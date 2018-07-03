@@ -1,7 +1,7 @@
 1) Create a new project and add the `ICSharpCode.Decompiler` nuget to your project.
 2) Add the following usings to your code:
 
-```
+```cs
 using ICSharpCode.Decompiler;
 using ICSharpCode.Decompiler.CSharp;
 using ICSharpCode.Decompiler.TypeSystem;
@@ -9,7 +9,7 @@ using ICSharpCode.Decompiler.TypeSystem;
 
 3) Now you can open an assembly file for decompilation with default settings:
 
-```
+```cs
 var decompiler = new CSharpDecompiler(fileName, new DecompilerSettings());
 ```
 
@@ -19,7 +19,7 @@ var decompiler = new CSharpDecompiler(fileName, new DecompilerSettings());
 
 The `FullTypeName(string)` supports reflection syntax.
 
-```
+```cs
 var decompiler = new CSharpDecompiler("Demo.ConsoleApp.exe", new DecompilerSettings());
 var name = new FullTypeName("Demo.ConsoleApp.Test+NestedClassTest");
 Console.WriteLine(decompiler.DecompileTypeAsString(name));
@@ -27,7 +27,7 @@ Console.WriteLine(decompiler.DecompileTypeAsString(name));
 
 * If you want to decompile one single member:
 
-```
+```cs
 var decompiler = new CSharpDecompiler("Demo.ConsoleApp.exe", new DecompilerSettings());
 var name = new FullTypeName("Demo.ConsoleApp.Test+NestedClassTest");
 ITypeDefinition typeInfo = decompiler.TypeSystem.Compilation.FindType(name).GetDefinition();
@@ -37,7 +37,7 @@ Console.WriteLine(decompiler.DecompileAsString(cecilProperty));
 
 * If you need the Cecil ModuleDefinition
 
-```
+```cs
 var decompiler = new CSharpDecompiler("Demo.ConsoleApp.exe", new DecompilerSettings());
 var name = new FullTypeName("Demo.ConsoleApp.Test+NestedClassTest");
 ITypeDefinition type = decompiler.TypeSystem.Compilation.FindType(name).GetDefinition();
