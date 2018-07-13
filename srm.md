@@ -12,7 +12,7 @@ The main reasons for this step were:
 # Summary of all the changes, aka Who Moved My Cheese?
 
 ## For ILSpy users
-You will (hopefully) not be affected in a bad way by this change. All functionality provided by ILSpy should stay the same or be improved only. If you come across any problem that worked in a previous version of ILSpy, but no longer in version 4.0, please [open an issue](https://github.com/icsharpcode/ILSpy/issues/new). Thank you!
+You will (hopefully) not be affected in a bad way by this change. All functionality provided by ILSpy should stay the same or be improved only. If you come across anything that worked in a previous version of ILSpy, but no longer in version 4.0, please [open an issue](https://github.com/icsharpcode/ILSpy/issues/new). Thank you!
 
 ## For users of the ICSharpCode.Decompiler nuget
 * `CSharpDecompiler`:
