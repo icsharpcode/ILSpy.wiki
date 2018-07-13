@@ -1,13 +1,14 @@
 The `srm` branch of ILSpy is - as the name suggests - a port of ILSpy and the underlying decompiler and disassembler engine to `System.Reflection.Metadata` [1] provided by Microsoft, already used in the Roslyn framework and Visual Studio. This change will be part of the upcoming ILSpy 4.0 release.
 
 The main reasons for this step were:
-* **Memory usage and performance:** Mono.Cecil has a very bulky object model in terms of memory usage. This made it necessary to copy all needed information from the Cecil objects to the *unresolved type system* (A representation of the metadata similar to plain source code, but without referenced assemblies). The `System.Reflection.Metadata` API is very lightweight in this regard, because it only allocates a few caches, and provides direct view-like access to the bytes in the metadata streams and tables, without ever creating a copy of the memory.
+
+* **Writing portable PDB files:** (currently in preview) ILSpy 4.0 comes with the ability to create portable PDB files from any assembly that can be successfully decompiled. These PDB files have the decompiled source code embedded, so all you need to do is store the PDB somewhere where the Visual Studio debugger can find it.
 
 * **Stability:** Mono.Cecil does not provide direct access to the IL bytes. It only provides a list of Instruction objects. This is very bad in terms of memory allocations and if there are any garbage bytes in the IL stream, it fails with an exception. It was also not possible to parse the IL bytes without Cecil internally accessing the debug information, which made our analyzers fail on assemblies with invalid debug metadata. With `System.Reflection.Metadata` we can now parse and interpret the IL bytes independently. This is a great improvement for both the analyzers and the disassembler.
 
-* **Missing information:** Some type information stored in signatures, was hidden by the Cecil object model and was only available after resolving type and member references, which made it impossible for us to recover this information, if the referenced assembly was not available. (DG: pls review)
-
-* **Writing portable PDB files:** (currently in preview) ILSpy 4.0 comes with the ability to create portable PDB files from any assembly that can be successfully decompiled.
+* **Memory usage and performance:** Mono.Cecil has a very bulky object model in terms of memory usage. Our type system implementation was originally written for SharpDevelop, where we only needed the type system for the public API of referenced assemblies. So to reduce memory usage in SharpDevelop, we decided to copy all needed information from the Cecil objects to the *unresolved type system*. In ILSpy we never did this "full copy" because we needed to keep the Cecil objects around anyways to get the IL instructions. However, we still had the "unresolved type system" layer in the codebase, even though it was no longer all that useful.
+The `System.Reflection.Metadata` API needs less memory, because it only allocates a few caches, and provides direct view-like access to the bytes in the metadata streams and tables, without ever creating a copy of the memory.
+So in ILSpy 4.0, we decided to eliminate the extra "unresolved type system" layer: the decompiler type system now directly uses `System.Reflection.Metadata`.
 
 # Summary of all the changes, aka Who Moved My Cheese?
 
@@ -22,8 +23,9 @@ You will (hopefully) not be affected in a bad way by this change. All functional
   - Added `DecodeMethodSignature` and `DecodeLocalSignature` to decode signatures into `IType` instances.
   - `Resolve*` methods to retrieve type system entities for metadata tokens.
   - `GetCecil` replaced by `IEntity.MetadataToken`: Each entity now "knows" its metadata token.
-  - `GetMetadata()`: Retrieves the SRM `MetadataReader` of the main assembly, which provides access to metadata tables. You can use `IEntity.MetadataToken` to retrieve metadata info. If you need to access an entity from a referenced assembly, you should use `IEntity.ParentAssembly.PEFile.Metadata` to access the corresponding `MetadataReader`.
-  - `GetModuleDefinition` or `IAssembly.PEFile` can be used to access the `PEFile`, which provides an interface to the metadata tables and streams.
+  - `GetMetadata()`: Retrieves the SRM `MetadataReader` of the main assembly, which provides access to metadata tables. You can use `IEntity.MetadataToken` to retrieve metadata info. If you need to access an entity from a referenced assembly, you should use `IEntity.ParentModule.PEFile.Metadata` to access the corresponding `MetadataReader`.
+  - `GetModuleDefinition` or `IModule.PEFile` can be used to access the `PEFile`, which provides an interface to the metadata tables and streams.
+  - Note: The IDecompilerTypeSystem API design is not yet final.
 * `UniversalAssemblyResolver`:
   - `LoadMainModule` removed: the `IAssemblyResolver` instance now needs to be constructed independently from the `CSharpDecompiler`. The `IAssemblyResolver` should be passed to the `CSharpDecompiler` contructor.
 * **NEW** `IDocumentationProvider` interface can be used to provide XML documentation comments.
@@ -32,8 +34,5 @@ You will (hopefully) not be affected in a bad way by this change. All functional
 ## For AddIn developers
 * Language API, Tree View and Search now uses the Decompiler TypeSystem.
 * IAnalyzer API (to be expanded after clean-up, refactoring)
-
-## Architecture internals
-(to be expanded)
 
 [1] https://github.com/dotnet/corefx/tree/master/src/System.Reflection.Metadata
