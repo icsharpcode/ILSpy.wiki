@@ -24,6 +24,10 @@ You will (hopefully) not be affected in a bad way by this change. All functional
   - `GetCecil` replaced by `IEntity.MetadataToken`: Each entity now "knows" its metadata token.
   - `GetMetadata()`: Retrieves the SRM `MetadataReader` of the main assembly, which provides access to metadata tables. You can use `IEntity.MetadataToken` to retrieve metadata info. If you need to access an entity from a referenced assembly, you should use `IEntity.ParentAssembly.PEFile.Metadata` to access the corresponding `MetadataReader`.
   - `GetModuleDefinition` or `IAssembly.PEFile` can be used to access the `PEFile`, which provides an interface to the metadata tables and streams.
+* `UniversalAssemblyResolver`:
+  - `LoadMainModule` removed: the `IAssemblyResolver` instance now needs to be constructed independently from the `CSharpDecompiler`. The `IAssemblyResolver` should be passed to the `CSharpDecompiler` contructor.
+* **NEW** `IDocumentationProvider` interface can be used to provide XML documentation comments.
+* **NEW** `IDebugInfoProvider` interface can be used to provide debug info to the decompiler.
 
 ## For AddIn developers
 * Language API, Tree View and Search now uses the Decompiler TypeSystem.
