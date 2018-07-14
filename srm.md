@@ -22,12 +22,14 @@ You will (hopefully) not be affected in a bad way by this change. All functional
   - now uses SRM's `EntityHandle` in all `Decompile*` methods. See *** for examples.
   - `ConvertType` removed: Use the `TypeSystem` to retrieve the IEntity instance and use `TypeSystemAstBuilder` to create the AstNode/AstType. 
 * `IDecompilerTypeSystem`:
-  - Added `DecodeMethodSignature` and `DecodeLocalSignature` to decode signatures into `IType` instances.
-  - `Resolve*` methods to retrieve type system entities for metadata tokens.
-  - `GetCecil` replaced by `IEntity.MetadataToken`: Each entity now "knows" its metadata token.
-  - `GetMetadata()`: Retrieves the SRM `MetadataReader` of the main assembly, which provides access to metadata tables. You can use `IEntity.MetadataToken` to retrieve metadata info. If you need to access an entity from a referenced assembly, you should use `IEntity.ParentModule.PEFile.Metadata` to access the corresponding `MetadataReader`.
-  - `GetModuleDefinition` or `IModule.PEFile` can be used to access the `PEFile`, which provides an interface to the metadata tables and streams.
-  - Note: The IDecompilerTypeSystem API design is not yet final.
+  - Integrated with the type system: `DecompilerTypeSystem` now implements `ICompilation`.
+  - `GetCecil` replaced by `IEntity.MetadataToken`: Each entity now stores its metadata token.
+  - New functionality:
+    - `dts.MainModule.GetDefinition()` to retrieve type system entities for metadata tokens (definitions only).
+    - `dts.MainModule.Resolve*` methods to retrieve type system entities for metadata tokens (both defs+refs).
+    - `dts.MainModule.Decode*` methods to decode stand-alone signatures.
+    - `dts.MainModule.PEFile`: Retrieves the `PEFile` instance that was used to construct the type system.
+    - `dts.MainModule.PEFile.Metadata` - the SRM `MetadataReader` of the main assembly, which provides access to metadata tables. You can use `IEntity.MetadataToken` to retrieve metadata info. If you need to access an entity from a referenced assembly, you should use `IEntity.ParentModule.PEFile.Metadata` to access the corresponding `MetadataReader`.
 * `UniversalAssemblyResolver`:
   - `LoadMainModule` removed: the `IAssemblyResolver` instance now needs to be constructed independently from the `CSharpDecompiler`. The `IAssemblyResolver` should be passed to the `CSharpDecompiler` contructor.
 * **NEW** `IDocumentationProvider` interface can be used to provide XML documentation comments.
