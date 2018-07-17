@@ -16,6 +16,12 @@ Overall, ILSpy now tends to use 30% less memory than before (of course, the exac
 # Frequently Asked Questions
 * **Why didn't you use library X (e.g. dnlib)?** We intentionally decided to use the official library used by the official .NET tooling. This makes us more or less "bug-compatible" when it comes to assemblies ILSpy can accept with ones that VS et al accept. Note that on purpose we do not venture into "overcoming security measures intended to make decompiling impossible".
 
+* **SRM is very low-level and hard to use. How do I ...?** We have a high-level type system (ICSharpCode.Decompiler.TypeSystem) wrapped around SRM. Anytime you need `Resolve()`, that's a sure sign you should be working with the type system and not SRM directly. (only the type system provides a resolve implementation)
+
+  Note: there are different options to configure the type system. The ILSpy UI is using it essentially in "single-assembly-mode", so it can't resolve across assembly boundaries. You can create a full type system via `new DecompilerTypeSystem(...)`.
+
+  Use `typeSystem.MainModule.GetDefinition()` to get the `ITypeDefinition` for a `TypeDefinitionHandle`. Then you can use the `GetAllBaseTypeDefinitions()` extension method to walk the list of basetypes. 
+
 # Summary of all the changes, aka Who Moved My Cheese?
 
 ## For ILSpy users
