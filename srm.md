@@ -13,6 +13,9 @@ The `System.Reflection.Metadata` API needs less memory, because it only allocate
 So in ILSpy 4.0, we decided to eliminate the extra "unresolved type system" layer: the decompiler type system now directly uses `System.Reflection.Metadata`.
 Overall, ILSpy now tends to use 30% less memory than before (of course, the exact numbers vary dramatically depending on the loaded assemblies and the actions performed in ILSpy).
 
+# Frequently Asked Questions
+* **Why didn't you use library X (e.g. dnlib)?** We intentionally decided to use the official library used by the official .NET tooling. This makes us more or less "bug-compatible" when it comes to assemblies ILSpy can accept with ones that VS et al accept. Note that on purpose we do not venture into "overcoming security measures intended to make decompiling impossible".
+
 # Summary of all the changes, aka Who Moved My Cheese?
 
 ## For ILSpy users
