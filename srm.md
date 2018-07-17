@@ -35,12 +35,14 @@ You will (hopefully) not be affected in a bad way by this change. All functional
     - `dts.MainModule.PEFile`: Retrieves the `PEFile` instance that was used to construct the type system.
     - `dts.MainModule.PEFile.Metadata` - the SRM `MetadataReader` of the main assembly, which provides access to metadata tables. You can use `IEntity.MetadataToken` to retrieve metadata info. If you need to access an entity from a referenced assembly, you should use `IEntity.ParentModule.PEFile.Metadata` to access the corresponding `MetadataReader`.
 * `UniversalAssemblyResolver`:
-  - `LoadMainModule` removed: the `IAssemblyResolver` instance now needs to be constructed independently from the `CSharpDecompiler`. The `IAssemblyResolver` should be passed to the `CSharpDecompiler` contructor.
+  - `LoadMainModule` removed: the `IAssemblyResolver` instance now needs to be constructed independently from the `CSharpDecompiler`. The `IAssemblyResolver` should be passed to the `CSharpDecompiler` constructor.
 * **NEW** `IDocumentationProvider` interface can be used to provide XML documentation comments.
 * **NEW** `IDebugInfoProvider` interface can be used to provide debug info to the decompiler.
 
 ## For AddIn developers
-* Language API, Tree View and Search now uses the Decompiler TypeSystem.
-* IAnalyzer API (to be expanded after clean-up, refactoring)
+* Language API and Tree View now uses the Decompiler TypeSystem.
+* **NEW** Analyzer API
+  - `AnalyzerTreeView.Instance.Analyze(IEntity)` is now publicly accessible.
+  - `IAnalyzer` and `ExportAnalyzerAttribute` should enable plugins to be able to add new analyzers.
 
 [1] https://github.com/dotnet/corefx/tree/master/src/System.Reflection.Metadata
