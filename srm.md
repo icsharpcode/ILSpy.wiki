@@ -14,15 +14,18 @@ So in ILSpy 4.0, we decided to eliminate the extra "unresolved type system" laye
 Overall, ILSpy now tends to use 30% less memory than before (of course, the exact numbers vary dramatically depending on the loaded assemblies and the actions performed in ILSpy).
 
 # Frequently Asked Questions
-* **Why didn't you use library X (e.g. dnlib)?** We intentionally decided to use the official library used by the official .NET tooling. This makes us more or less "bug-compatible" when it comes to assemblies ILSpy can accept with ones that VS et al accept. Note that on purpose we do not venture into "overcoming security measures intended to make decompiling impossible".
+* #### **Why didn't you use library X (e.g. dnlib)?**
+  We intentionally decided to use the official library used by the official .NET tooling. This makes us more or less "bug-compatible" when it comes to assemblies ILSpy can accept with ones that VS et al accept. Note that on purpose we do not venture into "overcoming security measures intended to make decompiling impossible".
 
-* **SRM is very low-level and hard to use. How do I ...?** We have a high-level type system (ICSharpCode.Decompiler.TypeSystem) wrapped around SRM. Anytime you need `Resolve()`, that's a sure sign you should be working with the type system and not SRM directly. (only the type system provides a resolve implementation)
+* #### **SRM is very low-level and hard to use. How do I ...?**
+  We have a high-level type system (ICSharpCode.Decompiler.TypeSystem) wrapped around SRM. Anytime you need `Resolve()`, that's a sure sign you should be working with the type system and not SRM directly. (only the type system provides a resolve implementation)
 
   Note: there are different options to configure the type system. The ILSpy UI is using it essentially in "single-assembly-mode", so it can't resolve across assembly boundaries. You can create a full type system via `new DecompilerTypeSystem(...)`.
 
   Use `typeSystem.MainModule.GetDefinition()` to get the `ITypeDefinition` for a `TypeDefinitionHandle`. Then you can use the `GetAllBaseTypeDefinitions()` extension method to walk the list of basetypes.
 
-* **Why is there no Body property on `IMethod`?** We do not load method bodies into the type system, because it is metadata-only. Method bodies are stored in a different part of the binary. However, it is very easy to get to the `MethodBodyBlock` from `IMethod`:
+* #### **Why is there no Body property on `IMethod`?**
+  We do not load method bodies into the type system, because it is metadata-only. Method bodies are stored in a different part of the binary. However, it is very easy to get to the `MethodBodyBlock` from `IMethod`:
 ```csharp
 public MethodBodyBlock GetMethodBody(IMethod method)
 {
@@ -35,7 +38,8 @@ public MethodBodyBlock GetMethodBody(IMethod method)
 ```
   Note that there is no object model for instructions. You will have to do the byte parsing yourself. However there are some extension / helper methods in [ICSharpCode.Decompiler.Disassembler.ILParser](https://github.com/icsharpcode/ILSpy/blob/master/ICSharpCode.Decompiler/Disassembler/ILParser.cs).
 
-* **How do I access instructions, local variables and try-blocks?** After getting the SRM `MethodBodyBlock` (like described above), you can get access to the IL byte stream via `MethodBodyBlock.GetILReader()` (there are `GetILBytes()` and `GetILContent()` as well, but it is a better idea to use `GetILReader()`, because it returns a `BlobReader` and avoids copying the bytes into a managed byte array. The aforementioned `ILParser` defines extension methods on `BlobReader`. Keep in mind that `BlobReader` is a value type, so changes are only reflected back to the caller if passed by-ref. The extension methods defined in `ILParser` are safe to use, because they are defined as `this ref ILReader`.
+* #### **How do I access instructions, local variables and try-blocks?**
+  After getting the SRM `MethodBodyBlock` (like described above), you can get access to the IL byte stream via `MethodBodyBlock.GetILReader()` (there are `GetILBytes()` and `GetILContent()` as well, but it is a better idea to use `GetILReader()`, because it returns a `BlobReader` and avoids copying the bytes into a managed byte array. The aforementioned `ILParser` defines extension methods on `BlobReader`. Keep in mind that `BlobReader` is a value type, so changes are only reflected back to the caller if passed by-ref. The extension methods defined in `ILParser` are safe to use, because they are defined as `this ref ILReader`.
 
   Local variables can be retrieved by decoding the `MethodBodyBlock.LocalSignature` (for example, by using `dts.MainModule.DecodeLocalSignature`). Exception regions can be accessed through `MethodBodyBlock.ExceptionRegions`.
 
