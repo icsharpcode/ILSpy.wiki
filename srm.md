@@ -22,7 +22,7 @@ Overall, ILSpy now tends to use 30% less memory than before (of course, the exac
 
   Use `typeSystem.MainModule.GetDefinition()` to get the `ITypeDefinition` for a `TypeDefinitionHandle`. Then you can use the `GetAllBaseTypeDefinitions()` extension method to walk the list of basetypes.
 
-* **Why is there no Body property on `IMethod`? How do I access instructions, local variables and try-blocks?** We do not load method bodies into the type system, because it is metadata-only. Method bodies are stored in a different part of the binary. However it is very easy to get to the `MethodBodyBlock` from `IMethod`:
+* **Why is there no Body property on `IMethod`?** We do not load method bodies into the type system, because it is metadata-only. Method bodies are stored in a different part of the binary. However, it is very easy to get to the `MethodBodyBlock` from `IMethod`:
 ```csharp
 public MethodBodyBlock GetMethodBody(IMethod method)
 {
@@ -34,6 +34,12 @@ public MethodBodyBlock GetMethodBody(IMethod method)
 }
 ```
   Note that there is no object model for instructions. You will have to do the byte parsing yourself. However there are some extension / helper methods in [ICSharpCode.Decompiler.Disassembler.ILParser](https://github.com/icsharpcode/ILSpy/blob/master/ICSharpCode.Decompiler/Disassembler/ILParser.cs).
+
+* **How do I access instructions, local variables and try-blocks?** After getting the SRM `MethodBodyBlock` (like described above), you can get access to the IL byte stream via `MethodBodyBlock.GetILReader()` (there are `GetILBytes()` and `GetILContent()` as well, but it is a better idea to use `GetILReader()`, because it returns a `BlobReader` and avoids copying the bytes into a managed byte array. The aforementioned `ILParser` defines extension methods on `BlobReader`. Keep in mind that `BlobReader` is a value type, so changes are only reflected back to the caller if passed by-ref. The extension methods defined in `ILParser` are safe to use, because they are defined as `this ref ILReader`.
+
+  Local variables can be retrieved by decoding the `MethodBodyBlock.LocalSignature` (for example, by using `dts.MainModule.DecodeLocalSignature`). Exception regions can be accessed through `MethodBodyBlock.ExceptionRegions`.
+
+  Note that `MethodBodyBlock.Size` includes the header bytes and exception regions. If you are only interested in the byte length of the IL instructions, you can use `MethodBodyBlock.GetILReader().Length`.
 
 # Summary of all the changes, aka Who Moved My Cheese?
 
