@@ -20,7 +20,20 @@ Overall, ILSpy now tends to use 30% less memory than before (of course, the exac
 
   Note: there are different options to configure the type system. The ILSpy UI is using it essentially in "single-assembly-mode", so it can't resolve across assembly boundaries. You can create a full type system via `new DecompilerTypeSystem(...)`.
 
-  Use `typeSystem.MainModule.GetDefinition()` to get the `ITypeDefinition` for a `TypeDefinitionHandle`. Then you can use the `GetAllBaseTypeDefinitions()` extension method to walk the list of basetypes. 
+  Use `typeSystem.MainModule.GetDefinition()` to get the `ITypeDefinition` for a `TypeDefinitionHandle`. Then you can use the `GetAllBaseTypeDefinitions()` extension method to walk the list of basetypes.
+
+* **Why is there no Body property on `IMethod`? How do I access instructions, local variables and try-blocks?** We do not load method bodies into the type system, because it is metadata-only. Method bodies are stored in a different part of the binary. However it is very easy to get to the `MethodBodyBlock` from `IMethod`:
+```csharp
+public MethodBodyBlock GetMethodBody(IMethod method)
+{
+	if (!method.HasBody || method.MetadataToken.IsNil)
+		return null;
+	var module = method.ParentModule.PEFile;
+	var md = module.Metadata.GetMethodDefinition((MethodDefinitionHandle)method.MetadataToken);
+	return module.Reader.GetMethodBody(md.RelativeVirtualAddress);
+}
+```
+  Note that there is no object model for instructions. You will have to do the byte parsing yourself. However there are some extension / helper methods in [ICSharpCode.Decompiler.Disassembler.ILParser](https://github.com/icsharpcode/ILSpy/blob/master/ICSharpCode.Decompiler/Disassembler/ILParser.cs).
 
 # Summary of all the changes, aka Who Moved My Cheese?
 
