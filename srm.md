@@ -41,7 +41,7 @@ public MethodBodyBlock GetMethodBody(IMethod method)
 * #### **How do I access instructions, local variables and try-blocks?**
   After getting the SRM `MethodBodyBlock` (like described above), you can get access to the IL byte stream via `MethodBodyBlock.GetILReader()` (there are `GetILBytes()` and `GetILContent()` as well, but it is a better idea to use `GetILReader()`, because it returns a `BlobReader` and avoids copying the bytes into a managed byte array. The aforementioned `ILParser` defines extension methods on `BlobReader`. Keep in mind that `BlobReader` is a value type, so changes are only reflected back to the caller if passed by-ref. The extension methods defined in `ILParser` are safe to use, because they are defined as `this ref ILReader`.
 
-  Local variables can be retrieved by decoding the `MethodBodyBlock.LocalSignature` (for example, by using `dts.MainModule.DecodeLocalSignature`). Exception regions can be accessed through `MethodBodyBlock.ExceptionRegions`.
+  Local variables can be retrieved by decoding the `MethodBodyBlock.LocalSignature` (for example, by using `dts.MainModule.DecodeLocalSignature()`). Exception regions can be accessed through `MethodBodyBlock.ExceptionRegions`.
 
   Note that `MethodBodyBlock.Size` includes the header bytes and exception regions. If you are only interested in the byte length of the IL instructions, you can use `MethodBodyBlock.GetILReader().Length`.
 
