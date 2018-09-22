@@ -101,6 +101,15 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="https://github.com/takeshixx/ILSpy-CosturaPlugin">link</a>
 </tr>
 
+<tr>
+<td>ILSpy-ILViewer- Preview IL code in ILSpy.</td>
+<td align="center">1.0</td>
+<td>Kazimierz Matyaszek</td>
+<td align="center">4.0.0.4326-beta2</td>
+<td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer/releases">link</a>
+<td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer">link</a>
+</tr>
+
 </table>
 
 Feel free to edit this page to add your own plugin.
