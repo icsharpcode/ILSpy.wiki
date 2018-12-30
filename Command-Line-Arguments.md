@@ -33,6 +33,8 @@ Available options:
     /language:name     Selects the specified language.
                        Example: 'ILSpy /language:C#' or 'ILSpy /language:IL'
 
+    /config:file       Specifies configuration file for new instance. (4.0 beta3+)
+
 # WM_COPYDATA (SendMessage API):
 
 ILSpy can be controlled by other programs that send a `WM_COPYDATA` message to its main window.
