@@ -31,15 +31,27 @@ Console.WriteLine(decompiler.DecompileTypeAsString(name));
 var decompiler = new CSharpDecompiler("Demo.ConsoleApp.exe", new DecompilerSettings());
 var name = new FullTypeName("Demo.ConsoleApp.Test+NestedClassTest");
 ITypeDefinition typeInfo = decompiler.TypeSystem.Compilation.FindType(name).GetDefinition();
-IMemberDefinition cecilProperty = decompiler.TypeSystem.GetCecil(typeInfo.Properties.First()).Resolve();
-Console.WriteLine(decompiler.DecompileAsString(cecilProperty));
+var tokenOfFirstMethod = typeInfo.Methods.First().MetadataToken;
+Console.WriteLine(decompiler.DecompileAsString(tokenOfFirstMethod));
 ```
 
-* If you need the Cecil ModuleDefinition
+* If you need access to low-level metadata tables:
 
 ```cs
-var decompiler = new CSharpDecompiler("Demo.ConsoleApp.exe", new DecompilerSettings());
-var name = new FullTypeName("Demo.ConsoleApp.Test+NestedClassTest");
-ITypeDefinition type = decompiler.TypeSystem.Compilation.FindType(name).GetDefinition();
-var module = decompiler.TypeSystem.GetCecil(type).Module
+ITypeDefinition type = decompiler.TypeSystem.FindType(nameOfUniResolver).GetDefinition();
+var module = type.ParentModule.PEFile;
+```
+
+* Get the child namespaces:
+
+```cs
+var icsdns = decompiler.TypeSystem.RootNamespace;
+foreach (var ns in icsdns.ChildNamespaces) Console.WriteLine(ns.FullName);
+```
+
+* Get types in a single namespace:
+
+```cs
+// ICSharpCode.Decompiler.TypeSystem is the first namespace
+var typesInNamespace = icsdns.ChildNamespaces.First().Types;
 ```
