@@ -1,3 +1,5 @@
+**Note: Please refer to the [Xamarin workbook](https://github.com/icsharpcode/ILSpy/blob/master/DecompilerNuGetDemos.workbook) for always up-to-date samples.**
+
 1) Create a new project and add the `ICSharpCode.Decompiler` nuget to your project.
 2) Add the following usings to your code:
 
