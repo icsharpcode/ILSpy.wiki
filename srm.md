@@ -1,4 +1,4 @@
-The `srm` branch of ILSpy is - as the name suggests - a port of ILSpy and the underlying decompiler and disassembler engine to `System.Reflection.Metadata` [1] provided by Microsoft, already used in the Roslyn framework and Visual Studio. This change will be part of the upcoming ILSpy 4.0 release.
+With the 4.0 release of ILSpy, the underlying decompiler and disassembler engine have been ported to `System.Reflection.Metadata` [1] provided by Microsoft, which is already used in the Roslyn framework and Visual Studio. 
 
 The main reasons for this step were:
 
