@@ -32,7 +32,7 @@ Console.WriteLine(decompiler.DecompileTypeAsString(name));
 ```cs
 var decompiler = new CSharpDecompiler("Demo.ConsoleApp.exe", new DecompilerSettings());
 var name = new FullTypeName("Demo.ConsoleApp.Test+NestedClassTest");
-ITypeDefinition typeInfo = decompiler.TypeSystem.Compilation.FindType(name).GetDefinition();
+ITypeDefinition typeInfo = decompiler.TypeSystem.MainModule.Compilation.FindType(name).GetDefinition();
 var tokenOfFirstMethod = typeInfo.Methods.First().MetadataToken;
 Console.WriteLine(decompiler.DecompileAsString(tokenOfFirstMethod));
 ```
