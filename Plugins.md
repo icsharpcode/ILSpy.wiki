@@ -58,9 +58,9 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 
 <tr>
 <td><a href="http://reflexil.net/">Reflexil </a> is an assembly editor </td>
-<td align="center">2.0</td>
-<td>Sebastien Lebreton</td>
 <td align="center">2.3</td>
+<td>Sebastien Lebreton</td>
+<td align="center">4.0.1.4530</td>
 <td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a></td>
 <td align="center"><a href="https://github.com/sailro/Reflexil/releases">link</a></td>
 </tr>
