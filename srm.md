@@ -52,7 +52,7 @@ You will (hopefully) not be affected in a bad way by this change. All functional
 
 ## For users of the ICSharpCode.Decompiler nuget
 * `CSharpDecompiler`:
-  - now uses SRM's `EntityHandle` in all `Decompile*` methods. See *** for examples.
+  - Now uses SRM's `EntityHandle` in all `Decompile*` methods. Use [MetadataTokens.EntityHandle](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.metadata.ecma335.metadatatokens.entityhandle?view=netcore-2.2) to create one. See *** for examples.
   - `ConvertType` removed: Use the `TypeSystem` to retrieve the IEntity instance and use `TypeSystemAstBuilder` to create the AstNode/AstType. 
 * `IDecompilerTypeSystem`:
   - Integrated with the type system: `DecompilerTypeSystem` now implements `ICompilation`.
