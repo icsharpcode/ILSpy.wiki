@@ -1,3 +1,5 @@
+All current releases are hosted on GitHub, and can be found in [Releases](https://github.com/icsharpcode/ILSpy/releases) - history is kept here.
+
 * 12/18/2017 [[ILSpy 3.0|ILSpy 3.0 Release Notes]]
 * 6/5/2016 [Version 2.4](https://github.com/icsharpcode/ILSpy/issues?q=milestone%3A2.4+is%3Aclosed)
 * 4/9/2016 [Version 2.3.2](https://github.com/icsharpcode/ILSpy/releases/tag/v2.3.2)
