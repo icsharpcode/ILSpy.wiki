@@ -19,6 +19,8 @@ The tree view contains a node for each step in the decompiler pipeline. You can 
 
 [[/images/ILSpy_5.0.0.5099-DebugSteps-Overview.png|Overview of the ILAst Debug steps]]
 
+The above image shows the ILAst right before the selected "Inline variable 'S_21'" step in Block `IL_003b`.
+
 You can step through a transform at a selected point by selecting the tree node and choosing `Debug this step` from the context menu. The debugger will then break right before the selected step starts. (Note that you will have to step out of a few stack frames to get back to the transform.)
 
 #### ILAst-specific options
