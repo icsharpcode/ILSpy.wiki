@@ -8,6 +8,7 @@ You can filter results by entity type:
 * Property (short: `p`)
 * Event (short: `e`)
 * Constant (short: `c`)
+* Resource (short `r:`)
 
 You can either select the desired filter from the drop-down on the right, or by using the short-code in the text box, for ex.: `t:Button` will find all types with the string 'Button' in their name.
 
