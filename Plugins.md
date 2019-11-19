@@ -103,9 +103,9 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 
 <tr>
 <td>ILSpy-ILViewer- Preview IL code in ILSpy.</td>
-<td align="center">1.0</td>
+<td align="center">1.0<br/>5.0</td>
 <td>Kazimierz Matyaszek</td>
-<td align="center">4.0.0.4326-beta2</td>
+<td align="center">4.0.0.4326<br/>5.0.2</td>
 <td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer/releases">link</a>
 <td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer">link</a>
 </tr>
