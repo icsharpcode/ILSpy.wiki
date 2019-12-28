@@ -47,10 +47,16 @@ Currently the following tables are supported:
 
 # Tooltips
 [[/images/ILSpy_MetadataExplorer_AttributesTooltips.png|Tooltips for attribute columns]]
+Tooltips for attribute columns
 
 [[/images/ILSpy_MetadataExplorer_SignatureTooltips.png|Tooltips for signatures]]
+Tooltips for signatures
 
 # Context actions
 [[/images/ILSpy_MetadataExplorer_DecompileEntitiesContextMenu.png|Decompile selected entity]]
+Decompile selected entity
 
 [[/images/ILSpy_MetadataExplorer_GoToToken.png|Jump to selected token]]
+Jump to selected token
+
+If you want to add other features, please feel free to open a new issue.
