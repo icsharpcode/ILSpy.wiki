@@ -15,6 +15,8 @@ Opening the generated ReadyToRun binary using ILSpy. You will notice that it loo
 
 To inspect the native code, you can switch to the `ReadyToRun` language in the language selector, select a method, the disassembly will be displayed in the code pane.
 
+[[/images/r2r_helloworld.png|Ready2Run information displayed]]
+
 As of 1-1-2020, only code is natively compiled. Therefore, for any tree nodes other than method (e.g. classes and fields), there is nothing particular to show.
 
 ## Use cases
