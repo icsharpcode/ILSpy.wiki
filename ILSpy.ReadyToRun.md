@@ -43,7 +43,3 @@ ILSpy.ReadyToRun is still very rough. Contributions are *very* welcomed.
 - [[ILSpy.ReadyToRun] Decorate the disassembly with GCInfo](https://github.com/icsharpcode/ILSpy/issues/1885)
 - [[ILSpy.ReadyToRun] Decorate the disassembly with DebugInfo](https://github.com/icsharpcode/ILSpy/issues/1886)
 - [[ILSpy.ReadyToRun] Supporting other architectures](https://github.com/icsharpcode/ILSpy/issues/1887)
-### Performance Improvement
-- [[ILSpy.ReadyToRun] Avoid eager parsing](https://github.com/icsharpcode/ILSpy/issues/1888)
-- [[ILSpy.ReadyToRun] Indexing the methods](https://github.com/icsharpcode/ILSpy/issues/1889)
-
