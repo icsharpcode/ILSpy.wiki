@@ -2,6 +2,7 @@ If your software is using ICS.Decompiler, please add it to the list:
 
 ## Open Source
 
+* [OmniSharp](https://github.com/OmniSharp/omnisharp-roslyn/tree/master/src/OmniSharp.Roslyn.CSharp/Services/Decompilation) and via [C# for Visual Studio Code](https://github.com/OmniSharp/omnisharp-vscode) this is surfaced in VS Code
 * [FsAutoComplete](https://github.com/fsharp/FsAutoComplete)
 * [SharpLab](https://sharplab.io)
 
