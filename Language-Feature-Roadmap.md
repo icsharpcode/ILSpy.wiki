@@ -1,5 +1,10 @@
 Current language feature status of the master branch is detailed in [#829](https://github.com/icsharpcode/ILSpy/issues/829). The following list shows all completed language versions.
 
+* Language features that are checked are implemented in the current master branch of ILSpy and have a minimal test suite at least. 
+* Language features that are crossed out will likely never be implemented in the decompiler, either because
+   * they are not reproducible from compiled binaries (e.g. constant interpolated strings, Caller info attributes),
+   * or they are of limited use and would require too much work to implement in the decompiler (e.g. static and global using directives, expression bodied members).
+
 # C# 1
 - XmlDoc (see also [#163](https://github.com/icsharpcode/ILSpy/issues/163))
 - switch(string) (see [`Switch`](https://github.com/icsharpcode/ILSpy/issues?q=is%3Aissue+label%3ASwitch) tag as well)
