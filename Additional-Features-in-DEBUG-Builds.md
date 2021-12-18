@@ -12,7 +12,7 @@ The "Typed IL" view shows the output produced by the ILReader, without any contr
 ### ILAst
 The ILAst view shows the ILAst of a single (top-level) ILFunction. Use `View -> Show debug steps` or the `Show Steps` button after the IL signature of the method, to open the "Debug Steps".
 
-You can view the CFG ("Control-flow graph") for each `BlockContainer` node in the ILAst output, by selecting `DEBUG -- Show CFG` from the context menu. ILSpy will then generate an image showing the CFG of that `BlockContainer`. Note that this feature requires that [Graphviz `dot.exe`](https://www.graphviz.org/download/) is in the `PATH` of your environment.
+You can view the CFG ("Control-flow graph") for each `BlockContainer` node in the ILAst output, by selecting `DEBUG -- Show CFG` from the context menu. ILSpy will then generate an image showing the CFG of that `BlockContainer`. Note that this feature requires that [Graphviz `dot.exe`](https://linkify.me/t4VKGSN) is in the `PATH` of your environment.
 
 #### Debug steps
 The tree view contains a node for each step in the decompiler pipeline. You can view the structure of the ILAst after each step by double-clicking on a tree node, or by pressing `Enter`. Use `Shift+Enter` to show the structure of the ILAst before the selected step. Both options are also included in the context menu on the tree view.
