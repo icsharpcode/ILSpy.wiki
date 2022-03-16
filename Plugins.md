@@ -57,6 +57,15 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </tr>
 
 <tr>
+<td><a href="https://www.ndepend.com/whatsnew#v20221-ILSpy-Plugin">NDepend</a> .NET assemblies analyzer </td>
+<td align="center">2022.1.0</td>
+<td>Zen Program</td>
+<td align="center">7.x</td>
+<td align="center"><a href="https://www.ndepend.com/download">link</a></td>
+<td align="center">none</td>
+</tr>
+
+<tr>
 <td><a href="http://reflexil.net/">Reflexil </a> is an assembly editor </td>
 <td align="center">2.3</td>
 <td>Sebastien Lebreton</td>
