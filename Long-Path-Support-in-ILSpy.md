@@ -1,6 +1,8 @@
 Ever since [v7.2-preview1](https://github.com/icsharpcode/ILSpy/releases/tag/v7.2-preview1) ILSpy has had support for long paths in Windows 10 iff a certain registry key was set.
 With our recent move to .NET 6.0 for ILSpy 8, we discovered that .NET internally converts paths to kernel path syntax, which do not have the same restrictions as "user space" paths.
-This works even without setting the registry key in Windows 10. Another reason was recent customer feedback that we were truncating file names of resources, which would be a breaking change, if the resources were loaded by filename.
+This works even without setting the registry key in Windows 10.
+
+Our conclusion was that we wanted to reduce complexity in ILSpy and now will only truncate individual path segments to 255 characters. Another reason was recent customer feedback that we were truncating file names of resources, which would be a breaking change, if the resources were loaded by filename. Note: If the resource filename is longer than 255 characters, it will still be truncated.
 
 # Known Issues
 
