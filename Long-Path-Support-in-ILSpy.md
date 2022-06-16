@@ -1,4 +1,4 @@
-Ever since [v7.2-preview1](https://github.com/icsharpcode/ILSpy/releases/tag/v7.2-preview1) ILSpy has had support for long paths in Windows 10 iff a certain registry key was set.
+Ever since [v7.2-preview1](https://github.com/icsharpcode/ILSpy/releases/tag/v7.2-preview1) ILSpy has had support for long paths in Windows 10 if a certain registry key was set.
 With our recent move to .NET 6.0 for ILSpy 8, we discovered that .NET internally converts paths to kernel path syntax, which do not have the same restrictions as "user space" paths.
 This works even without setting the registry key in Windows 10.
 
