@@ -1,6 +1,6 @@
 # ILSpy Plugins
 
-[ILSpy](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) will load any *.Plugin.dll files in the directory containing ILSpy.exe. [MEF](http://mef.codeplex.com/) is used to allow plugins to extend the ILSpy functionality.
+[[ILSpy|Home]] will load any *.Plugin.dll files in the directory containing ILSpy.exe. [MEF](http://mef.codeplex.com/) is used to allow plugins to extend the ILSpy functionality.
 Take a look at the "TestPlugin" in the ILSpy source code download to see how it works.
 
 ## Plugin Gallery
