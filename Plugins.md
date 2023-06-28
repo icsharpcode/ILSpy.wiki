@@ -119,6 +119,15 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer">link</a>
 </tr>
 
+<tr>
+<td>BatchExport Plugin - export desired functions by given input</td>
+<td align="center">1.0.0</td>
+<td>SirHerpDerp</td>
+<td align="center">8.0.0</td>
+<td align="center"><a href="https://github.com/SirHerpDerp/BatchExportPlugin/releases">link</a>
+<td align="center"><a href="https://github.com/SirHerpDerp/BatchExportPlugin">link</a>
+</tr>
+
 </table>
 
 Feel free to edit this page to add your own plugin.
