@@ -27,6 +27,15 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </thead>
 
 <tr>
+<td><a href="https://www.xsharp.info/">XSharp Language</a> decompiler</td>
+<td align="center">5.02 / 6.2.1</td>
+<td>Fabrice Foray</td>
+<td align="center">5.02 / 6.2.1</td>
+<td align="center"><a href="https://www.xsharp.info/itm-downloads?folder=general%252FTools">link</a>
+<td align="center"><a href="https://github.com/X-Sharp/ILSpy-Plugin">link</a>
+</tr>
+
+<tr>
 <td>Alphabetical Assembly Sort - Case-insensitive assembly sorting</td>
 <td align="center">1.0.0.3</td>
 <td>Michael Bone</td>
@@ -69,15 +78,6 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center">3.1.0.3637 - beta2</td>
 <td align="center"><a href="https://dotnetfalconcontent.blob.core.windows.net/ilspy-plugin-to-decompile-an-assembly-with-reflectionemit/ILGenerationLanguage.Plugin.dll">link</a>
 <td align="center"><a href="https://github.com/conwid/ILGenerationLanguage">link</a>
-</tr>
-
-<tr>
-<td><a href="https://www.xsharp.info/">XSharp Language</a> decompiler</td>
-<td align="center">5.02 / 6.2.1</td>
-<td>Fabrice Foray</td>
-<td align="center">5.02 / 6.2.1</td>
-<td align="center"><a href="https://www.xsharp.info/itm-downloads?folder=general%252FTools">link</a>
-<td align="center"><a href="https://github.com/X-Sharp/ILSpy-Plugin">link</a>
 </tr>
 
 <tr>
