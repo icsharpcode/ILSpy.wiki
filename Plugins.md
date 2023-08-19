@@ -36,15 +36,6 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </tr>
 
 <tr>
-<td>Alphabetical Assembly Sort - Case-insensitive assembly sorting</td>
-<td align="center">1.0.0.3</td>
-<td>Michael Bone</td>
-<td align="center">2.0.0.1595</td>
-<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a></td>
-<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a></td>
-</tr>
-
-<tr>
 <td><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">Copy fully qualified type name</a> to clipboard</td>
 <td align="center">1.0.0.1</td>
 <td>Donatas Maciunas</td>
@@ -97,6 +88,16 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer/releases">link</a>
 <td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer">link</a>
 </tr>
+
+<tr>
+<td>Alphabetical Assembly Sort - Case-insensitive assembly sorting</td>
+<td align="center">1.0.0.3</td>
+<td>Michael Bone</td>
+<td align="center">2.0.0.1595</td>
+<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.dll">link</a></td>
+<td align="center"><a href="http://users.senet.com.au/%7Emjbone/Alphabetize.Plugin.zip">link</a></td>
+</tr>
+
 
 </table>
 
