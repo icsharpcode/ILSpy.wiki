@@ -8,7 +8,7 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 | Description | Version | Author | Compiled Against | Binary | Source |
 | --- | --- | --- | --- | --- | --- |
 | BatchExport Plugin - export desired functions by given input | 1.0.0 | SirHerpDerp | 8.0.0 | [link](https://github.com/SirHerpDerp/BatchExportPlugin/releases) | [link](https://github.com/SirHerpDerp/BatchExportPlugin) |
-| Windows 11 Context Menu | 1.0.*  | modz20124  | n/a | [link](https://github.com/modz2014/ILSpyContextMenu/releases) | [link](https://github.com/modz2014/ILSpyContextMenu/) |
+| Windows 11 Context Menu | 1.0.*  | modz2014 | n/a | [link](https://github.com/modz2014/ILSpyContextMenu/releases) | [link](https://github.com/modz2014/ILSpyContextMenu/) |
 |  |  |  |  |  |  |
 
 ## Outdated/Unmaintained Plugins
