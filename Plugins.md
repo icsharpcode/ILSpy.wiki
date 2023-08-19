@@ -36,15 +36,6 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </tr>
 
 <tr>
-<td>Alphabetical Assembly Sort - Case-insensitive, SxS assembly sorting</td>
-<td align="center">1.0.0.2</td>
-<td>Michael Bone and Jordan Pickwell</td>
-<td align="center">1.0.0.988</td>
-<td align="center"><a href="http://www.multiupload.com/36RCB22FUF">link</a></td>
-<td align="center"><a href="http://www.multiupload.com/OQWUIOMEC7">link</a></td>
-</tr>
-
-<tr>
 <td>Assembly Visualizer - type hierarchies, assembly dependencies and member interactions visualization</td>
 <td align="center">1.0.3.1</td>
 <td>Denis Markelov</td>
