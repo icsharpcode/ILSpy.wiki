@@ -3,7 +3,13 @@
 [[ILSpy|Home]] will load any *.Plugin.dll files in the directory containing ILSpy.exe. [MEF](http://mef.codeplex.com/) is used to allow plugins to extend the ILSpy functionality.
 Take a look at the "TestPlugin" in the ILSpy source code download to see how it works.
 
-## Plugin Gallery
+## Current Plugins
+
+| Description | Version | Author | Compiled Against | Binary | Source |
+| --- | --- | --- | --- | --- | --- |
+| BatchExport Plugin - export desired functions by given input | 1.0.0 | SirHerpDerp | 8.0.0 | [link](https://github.com/SirHerpDerp/BatchExportPlugin/releases) | [link](https://github.com/SirHerpDerp/BatchExportPlugin) |
+
+## Outdated/Unmaintained Plugins
 
 <table>
 <caption>This is a list of plugins contributed by ILSpy users:</caption>
@@ -54,15 +60,6 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center">2.0.0.1595</td>
 <td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin/raw/master/Plugin/ILSpy.CopyFullyQualifiedTypeName.Plugin.dll">link</a></td>
 <td align="center"><a href="https://github.com/mdonatas/ILSpy.CopyFullyQualifiedTypeName.Plugin">link</a></td>
-</tr>
-
-<tr>
-<td><a href="https://www.ndepend.com/whatsnew#v20221-ILSpy-Plugin">NDepend</a> .NET assemblies analyzer </td>
-<td align="center">2022.1.0</td>
-<td>Zen Program</td>
-<td align="center">7.x</td>
-<td align="center"><a href="https://www.ndepend.com/download">link</a></td>
-<td align="center">none</td>
 </tr>
 
 <tr>
@@ -117,15 +114,6 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 <td align="center">4.0.0.4326<br/>5.0.2</td>
 <td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer/releases">link</a>
 <td align="center"><a href="https://github.com/kmatyaszek/ILSpy-ILViewer">link</a>
-</tr>
-
-<tr>
-<td>BatchExport Plugin - export desired functions by given input</td>
-<td align="center">1.0.0</td>
-<td>SirHerpDerp</td>
-<td align="center">8.0.0</td>
-<td align="center"><a href="https://github.com/SirHerpDerp/BatchExportPlugin/releases">link</a>
-<td align="center"><a href="https://github.com/SirHerpDerp/BatchExportPlugin">link</a>
 </tr>
 
 </table>
