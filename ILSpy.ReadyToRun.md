@@ -38,8 +38,5 @@ Using [`COMPLUS_JitDump`]([https://github.com/dotnet/runtime/blob/master/docs/wo
 ## TODO
 ILSpy.ReadyToRun is still very rough. Contributions are *very* welcomed.
 ### Functionalities improvement
-- [[ILSpy.ReadyToRun] Display ReadyToRun header information](https://github.com/icsharpcode/ILSpy/issues/1883)
-- [[ILSpy.ReadyToRun] Decorate the disassembly with UnwindInfo](https://github.com/icsharpcode/ILSpy/issues/1884)
-- [[ILSpy.ReadyToRun] Decorate the disassembly with GCInfo](https://github.com/icsharpcode/ILSpy/issues/1885)
 - [[ILSpy.ReadyToRun] Decorate the disassembly with DebugInfo](https://github.com/icsharpcode/ILSpy/issues/1886)
 - [[ILSpy.ReadyToRun] Supporting other architectures](https://github.com/icsharpcode/ILSpy/issues/1887)
