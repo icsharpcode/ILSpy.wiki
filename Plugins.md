@@ -47,7 +47,7 @@ Take a look at the "TestPlugin" in the ILSpy source code download to see how it 
 </tr>
 
 <tr>
-<td><a href="http://reflexil.net/">Reflexil </a> is an assembly editor <strong>DISCONTINUED</strong></td>
+<td>Reflexil is an assembly editor <strong>DISCONTINUED</strong></td>
 <td align="center">2.3</td>
 <td>Sebastien Lebreton</td>
 <td align="center">4.0.1.4530</td>
