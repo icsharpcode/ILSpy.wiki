@@ -1,6 +1,7 @@
 ILSpy is the open-source .NET assembly browser and decompiler.
 
 * [[Release History]]
+* [[Talks and Presentations]]
 * [[Windows Explorer Integration]]
 * [[Plugins]]
 * [[Getting Started With ICSharpCode.Decompiler]]
